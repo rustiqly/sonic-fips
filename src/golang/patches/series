@@ -1,2 +1,3 @@
 openssl-config.patch
-go_testcase_cert_expire.patch
+disable-vdso-test-for-armhf.patch
+preserve-fips140-archives.patch
